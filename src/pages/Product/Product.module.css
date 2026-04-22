@@ -1,0 +1,398 @@
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.productPage {
+  padding: 30px 0;
+  animation: fadeIn 0.5s ease;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.notFound {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.notFound h2 {
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.productSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: linear-gradient(145deg, #1a1a1a, #0a0a0a);
+  border: 1px solid rgba(214, 40, 40, 0.2);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  margin-bottom: 30px;
+  animation: slideIn 0.6s ease;
+}
+
+.imageSection {
+  position: relative;
+}
+
+.mainImage {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.category {
+  display: inline-block;
+  background: linear-gradient(135deg, #D62828, #8b0000);
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 700;
+  width: fit-content;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(214, 40, 40, 0.4);
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 900;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.3;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.ratingBlock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stars {
+  display: flex;
+  gap: 3px;
+}
+
+.star {
+  font-size: 22px;
+  cursor: default;
+}
+
+.starFilled {
+  color: #D62828;
+  text-shadow: 0 0 10px rgba(214, 40, 40, 0.5);
+}
+
+.starEmpty {
+  color: #444;
+}
+
+.starInteractive {
+  cursor: pointer;
+  transition: transform 0.2s ease, text-shadow 0.2s ease;
+}
+
+.starInteractive:hover {
+  transform: scale(1.25);
+  text-shadow: 0 0 15px rgba(214, 40, 40, 0.8);
+}
+
+.ratingValue {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.reviewCount {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.priceBlock {
+  padding: 24px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.price {
+  font-size: 40px;
+  font-weight: 900;
+  color: #ffffff;
+  text-shadow: 0 0 30px rgba(214, 40, 40, 0.3);
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.addToCartBtn {
+  padding: 18px 36px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.addToCartBtn.added {
+  background: linear-gradient(135deg, #4CAF50, #2e7d32);
+}
+
+/* Reviews Section */
+.reviewsSection {
+  background: linear-gradient(145deg, #1a1a1a, #0a0a0a);
+  border: 1px solid rgba(214, 40, 40, 0.2);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.6s ease 0.2s both;
+}
+
+.reviewsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.reviewsTitle {
+  font-size: 26px;
+  font-weight: 900;
+  color: #ffffff;
+  margin: 0;
+}
+
+.writeReviewBtn {
+  padding: 12px 24px;
+  font-size: 14px;
+}
+
+.loginPrompt {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(214, 40, 40, 0.2);
+  padding: 28px;
+  border-radius: 14px;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.loginPrompt p {
+  margin: 0 0 18px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.reviewForm {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(214, 40, 40, 0.2);
+  padding: 28px;
+  border-radius: 14px;
+  margin-bottom: 28px;
+}
+
+.formField {
+  margin-bottom: 18px;
+}
+
+.formField label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.textarea {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: all 0.3s ease;
+}
+
+.textarea::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #D62828;
+  background: rgba(214, 40, 40, 0.08);
+  box-shadow: 0 0 25px rgba(214, 40, 40, 0.2);
+}
+
+.formActions {
+  display: flex;
+  gap: 14px;
+}
+
+.cancelBtn {
+  padding: 14px 28px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cancelBtn:hover {
+  border-color: #D62828;
+  color: #D62828;
+  background: rgba(214, 40, 40, 0.1);
+}
+
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reviewCard {
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+.reviewCard:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(214, 40, 40, 0.3);
+  transform: translateX(5px);
+}
+
+.reviewHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.reviewAuthor {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.authorAvatar {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #D62828, #8b0000);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 800;
+  box-shadow: 0 4px 15px rgba(214, 40, 40, 0.4);
+}
+
+.authorName {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.reviewDate {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.reviewRating {
+  margin-bottom: 14px;
+}
+
+.reviewText {
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.noReviews {
+  text-align: center;
+  padding: 50px 20px;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 15px;
+}
+
+@media (max-width: 1024px) {
+  .productSection {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .productSection {
+    padding: 24px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .price {
+    font-size: 32px;
+  }
+
+  .addToCartBtn {
+    padding: 16px 28px;
+    font-size: 16px;
+  }
+
+  .reviewsSection {
+    padding: 24px;
+  }
+
+  .reviewsHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .reviewAuthor {
+    gap: 12px;
+  }
+
+  .authorAvatar {
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+  }
+}

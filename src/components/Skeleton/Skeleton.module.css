@@ -1,0 +1,181 @@
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+}
+
+/* Card Skeleton */
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 48, 73, 0.08);
+}
+
+.image {
+  composes: skeleton;
+  aspect-ratio: 1;
+  width: 100%;
+}
+
+.content {
+  padding: 16px;
+}
+
+.title {
+  composes: skeleton;
+  height: 20px;
+  margin-bottom: 12px;
+}
+
+.rating {
+  composes: skeleton;
+  height: 16px;
+  width: 100px;
+  margin-bottom: 12px;
+}
+
+.footer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.price {
+  composes: skeleton;
+  height: 24px;
+  width: 100px;
+}
+
+.button {
+  composes: skeleton;
+  height: 40px;
+  flex: 1;
+}
+
+/* Product Page Skeleton */
+.productPage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 48, 73, 0.08);
+}
+
+.imageSection {
+  aspect-ratio: 1;
+}
+
+.mainImage {
+  composes: skeleton;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1;
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.infoSection .title {
+  height: 32px;
+  width: 80%;
+}
+
+.infoSection .rating {
+  width: 150px;
+}
+
+.infoSection .price {
+  height: 36px;
+  width: 150px;
+}
+
+.description {
+  composes: skeleton;
+  height: 100px;
+}
+
+.infoSection .button {
+  height: 50px;
+  width: 200px;
+}
+
+/* Cart Skeleton */
+.cart {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cartItem {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 48, 73, 0.08);
+}
+
+.itemImage {
+  composes: skeleton;
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.itemInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.itemTitle {
+  composes: skeleton;
+  height: 20px;
+  width: 70%;
+}
+
+.itemPrice {
+  composes: skeleton;
+  height: 24px;
+  width: 100px;
+}
+
+@media (max-width: 768px) {
+  .productPage {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .cartItem {
+    padding: 16px;
+  }
+
+  .itemImage {
+    width: 80px;
+    height: 80px;
+  }
+}

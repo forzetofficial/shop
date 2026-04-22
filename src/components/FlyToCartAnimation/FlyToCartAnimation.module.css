@@ -1,0 +1,5 @@
+.hiddenTrigger {
+  all: unset;
+  cursor: pointer;
+  display: contents;
+}

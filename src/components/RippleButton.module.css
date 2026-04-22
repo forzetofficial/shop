@@ -1,0 +1,59 @@
+.button {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  background: #D62828;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 4px 12px rgba(214, 40, 40, 0.3);
+}
+
+.button:hover:not(:disabled) {
+  background: #b52020;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(214, 40, 40, 0.4);
+}
+
+.button:active:not(:disabled),
+.pressed {
+  transform: scale(0.95) translateY(0);
+  box-shadow: 0 2px 8px rgba(214, 40, 40, 0.2);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.ripple {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  margin-left: -50px;
+  margin-top: -50px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  animation: ripple-animation 0.6s ease-out;
+  pointer-events: none;
+}
+
+@keyframes ripple-animation {
+  from {
+    transform: scale(0);
+    opacity: 1;
+  }
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}

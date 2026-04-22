@@ -1,0 +1,122 @@
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.footer {
+  background: linear-gradient(180deg, #0a0a0a, #000000);
+  color: white;
+  margin-top: auto;
+  padding: 60px 0 24px;
+  border-top: 1px solid rgba(214, 40, 40, 0.2);
+  animation: fadeIn 0.5s ease;
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #D62828, transparent);
+  opacity: 0.5;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footerLogo {
+  font-size: 26px;
+  font-weight: 900;
+  color: #D62828;
+  margin-bottom: 16px;
+  text-shadow: 0 0 20px rgba(214, 40, 40, 0.5);
+  letter-spacing: 1px;
+}
+
+.footerTitle {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 18px;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.footerText {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.footerLinks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerLinks li {
+  margin-bottom: 12px;
+}
+
+.footerLinks a {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  position: relative;
+  padding-left: 15px;
+}
+
+.footerLinks a::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #D62828;
+  opacity: 0;
+  transform: translateX(-5px);
+  transition: all 0.3s ease;
+}
+
+.footerLinks a:hover {
+  color: #ffffff;
+  padding-left: 20px;
+}
+
+.footerLinks a:hover::before {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.footerBottom {
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.footerBottom p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 0 18px;
+  }
+
+  .footerContent {
+    gap: 30px;
+  }
+}
